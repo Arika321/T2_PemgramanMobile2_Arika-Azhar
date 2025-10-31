@@ -19,19 +19,6 @@ Selain itu, aplikasi juga menerapkan **tema gelap (dark mode)** dan **tema teran
 
 ---
 
-##  📂 Struktur Folder
-lib/
-│
-├── main.dart           // Entry point aplikasi
-├── app_theme.dart      // Pengaturan tema light & dark
-├── pages/
-│   ├── profile_page.dart  // Halaman profil pengguna
-│   └── about_page.dart    // Halaman tentang aplikasi
-└── widgets/
-    └── profile_card.dart  // Widget kartu profil pengguna
-
----
-
 ## 🎯 Tujuan Pembelajaran
 
 1. Menerapkan konsep dasar **Flutter widgets** seperti `Container`, `Column`, `Row`, `Text`, `Image`, dan `Card`.  
